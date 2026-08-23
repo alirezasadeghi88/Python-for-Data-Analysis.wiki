@@ -16,6 +16,8 @@ Although Python is a great language for analytical applications, most Python cod
 - [[NumPy]]
 This library performs numerical calculations in Python. One of the uses of this library is data analysis and is useful for porting them to other libraries.
 - [[pandas]]
+It
+provides convenient indexing functionality to enable you to reshape, slice and dice, perform aggregations, and select subsets of data. Since data manipulation, prepara tion, and cleaning are such important skills in data analysis, pandas is one of the primary focuses of this book.
 - [[matplotlib]]
 - [[IPython and Jupyter]]
 - [[SciPy]]
