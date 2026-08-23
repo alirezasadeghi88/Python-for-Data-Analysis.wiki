@@ -19,6 +19,7 @@ This library performs numerical calculations in Python. One of the uses of this 
 It
 provides convenient indexing functionality to enable you to reshape, slice and dice, perform aggregations, and select subsets of data. Since data manipulation, prepara tion, and cleaning are such important skills in data analysis, pandas is one of the primary focuses of this book.
 - [[matplotlib]]
+This library is for generating charts.It is designed for creating plots suitable for publication.
 - [[IPython and Jupyter]]
 - [[SciPy]]
 - [[scikit-learn]]
