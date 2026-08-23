@@ -14,6 +14,7 @@ Although Python is a great language for analytical applications, most Python cod
 ## 1.3 Essential Python Libraries
 
 - [[NumPy]]
+This library performs numerical calculations in Python. One of the uses of this library is data analysis and is useful for porting them to other libraries.
 - [[pandas]]
 - [[matplotlib]]
 - [[IPython and Jupyter]]
