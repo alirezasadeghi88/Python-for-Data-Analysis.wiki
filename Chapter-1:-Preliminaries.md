@@ -21,6 +21,7 @@ provides convenient indexing functionality to enable you to reshape, slice and d
 - [[matplotlib]]
 This library is for generating charts.It is designed for creating plots suitable for publication.
 - [[IPython and Jupyter]]
+This library is designed for interactive computing and software development and has access to the operating system file system.
 - [[SciPy]]
 - [[scikit-learn]]
 - [[statsmodels]]
