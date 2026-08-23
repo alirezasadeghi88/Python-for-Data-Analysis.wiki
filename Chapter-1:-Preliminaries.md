@@ -9,6 +9,7 @@
 - [[Python as Glue]]
 - [[Solving the "Two-Language" Problem]]
 - [[Why Not Python?]]
+Although Python is a great language for analytical applications, most Python code runs slower than code written in Java. Python is a language that can run highly concurrent and multithreaded programs, especially programs that are CPU-bound by threads, because Python has a global interpreter lock called the GIL, which prevents more than one statement from executing at a time.
 
 ## 1.3 Essential Python Libraries
 
