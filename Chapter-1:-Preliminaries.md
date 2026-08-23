@@ -23,8 +23,11 @@ This library is for generating charts.It is designed for creating plots suitable
 - [[IPython and Jupyter]]
 This library is designed for interactive computing and software development and has access to the operating system file system.
 - [[SciPy]]
+SciPy is a collection of packages addressing a number of foundational problems in scientific computing.
 - [[scikit-learn]]
+ scikit-learn has become the premier generalpurpose machine learning toolkit for Python programmers
 - [[statsmodels]]
+statsmodels is a statistical analysis package
 - [[Other Packages]]
 
 ## 1.4 Installation and Setup
