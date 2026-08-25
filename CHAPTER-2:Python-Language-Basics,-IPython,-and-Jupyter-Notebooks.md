@@ -37,3 +37,8 @@ Scalar Types
 
 Python has a small set of built-in types for handling numerical data, strings, Boolean
 (True or False) values, and dates and time.
+
+Bytes and Unicode
+
+In modern Python (i.e., Python 3.0 and up), Unicode has become the first-class
+string type to enable more consistent handling of ASCII and non-ASCII text.
