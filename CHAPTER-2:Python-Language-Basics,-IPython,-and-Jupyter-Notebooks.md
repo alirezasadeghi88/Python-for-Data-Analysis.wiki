@@ -13,3 +13,7 @@ With the word Return  and Enter we can execute your command.
 Running the Jupyter Notebook
 
 We can use Jupyter as a local computing environment. We can deploy it on other servers and access it remotely.
+
+Tab Completion
+
+We can search the namespace for any variable we type by pressing the Tab key.
