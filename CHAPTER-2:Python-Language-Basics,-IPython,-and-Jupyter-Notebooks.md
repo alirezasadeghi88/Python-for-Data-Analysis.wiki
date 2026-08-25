@@ -28,3 +28,7 @@ Language Semantics
 
 The Python language design is distinguished by its emphasis on readability, simplic‐
 ity, and explicitness.
+
+Everything is an object
+
+In Python, every number, string, data structure, function, class, and module has a dedicated box in the Python interpreter called a Python object.
