@@ -21,3 +21,10 @@ We can search the namespace for any variable we type by pressing the Tab key.
 Introspection
 
 We can display general information about a variable by putting ? before or after it.
+
+2.3 Python Language Basics
+
+Language Semantics
+
+The Python language design is distinguished by its emphasis on readability, simplic‐
+ity, and explicitness.
