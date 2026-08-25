@@ -32,3 +32,8 @@ ity, and explicitness.
 Everything is an object
 
 In Python, every number, string, data structure, function,class and module has a dedicated box in the Python interpreter called a Python object.In practice this makes the language very flexible, as even functions can be treated like any other object.
+
+Scalar Types
+
+Python has a small set of built-in types for handling numerical data, strings, Boolean
+(True or False) values, and dates and time.
