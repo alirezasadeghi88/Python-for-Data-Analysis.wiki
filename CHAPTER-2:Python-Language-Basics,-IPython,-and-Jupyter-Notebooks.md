@@ -17,3 +17,7 @@ We can use Jupyter as a local computing environment. We can deploy it on other s
 Tab Completion
 
 We can search the namespace for any variable we type by pressing the Tab key.
+
+Introspection
+
+We can display general information about a variable by putting ? before or after it.
