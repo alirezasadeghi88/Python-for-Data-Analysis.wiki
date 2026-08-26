@@ -54,7 +54,14 @@ In this feature, we can return multiple values ​​in a simple way.
 
 - [[Functions Are Objects]]
 
+Python has support for so-called anonymous or lambda functions, which are a way
+of writing functions consisting of a single statement, the result of which is the return
+value. They are defined with the lambda keyword, which has no meaning other than
+"we are declaring an anonymous function"
+
 - [[Anonymous (Lambda) Functions]]
+
+Many objects in Python support iteration, such as over objects in a list or lines in a file. This is accomplished by means of the iterator protocol, a generic way to make objects iterable
 
 - [[Generators]]
 
