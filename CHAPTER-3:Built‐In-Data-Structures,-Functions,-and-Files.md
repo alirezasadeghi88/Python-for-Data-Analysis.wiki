@@ -22,6 +22,20 @@ A set is an unordered collection of unique elements.A set can be created in two 
 
 - [[Built-In Sequence Functions]]
 
+1 enumerate:
+
+It’s common when iterating over a sequence to want to keep track of the index of the
+current item.
+
+2 sorted:
+
+The sorted function returns a new sorted list from the elements of any sequence
+
+3 zip:
+
+zip “pairs” up the elements of a number of lists, tuples, or other sequences to create a
+list of tuples
+
 - [[List, Set, and Dictionary Comprehensions]]
 
 ## 3.2 Functions
