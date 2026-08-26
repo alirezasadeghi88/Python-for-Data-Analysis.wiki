@@ -4,6 +4,9 @@
 
 - [[Tuple]]
 
+A tuple is a fixed-length, immutable sequence of Python objects which, once assigned,
+cannot be changed.
+
 - [[List]]
 
 - [[Dictionary]]
