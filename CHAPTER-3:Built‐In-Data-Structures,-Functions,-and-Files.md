@@ -3,3 +3,13 @@
 ## 3.1 Data Structures and Sequences
 
 - [[Tuple]]
+
+- [[List]]
+
+- [[Dictionary]]
+
+- [[Set]]
+
+- [[Built-In Sequence Functions]]
+
+- [[List, Set, and Dictionary Comprehensions]]
