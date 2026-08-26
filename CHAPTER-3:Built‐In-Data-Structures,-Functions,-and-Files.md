@@ -38,6 +38,8 @@ list of tuples
 
 - [[List, Set, and Dictionary Comprehensions]]
 
+They allow you to concisely form a new list by filtering the elements of a collection, transforming the elements passing the filter into one concise expression.
+
 ## 3.2 Functions
 
 - [[Namespaces, Scope, and Local Functions]]
