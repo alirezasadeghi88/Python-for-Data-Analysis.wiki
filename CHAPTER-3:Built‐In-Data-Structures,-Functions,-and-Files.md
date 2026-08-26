@@ -13,6 +13,9 @@ lists are variable length and their contents can be modified in place. Lists are
 
 - [[Dictionary]]
 
+The dictionary or dict may be the most important built-in Python data structure.A dictionary stores a collection of key-value pairs, where key and
+value are Python objects. Each key is associated with a value so that a value can be conveniently retrieved, inserted, modified, or deleted given a particular key.
+
 - [[Set]]
 
 - [[Built-In Sequence Functions]]
