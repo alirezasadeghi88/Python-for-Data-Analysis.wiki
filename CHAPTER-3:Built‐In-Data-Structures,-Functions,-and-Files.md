@@ -50,6 +50,8 @@ Functions can access variables created inside the function as well as those outs
 
 - [[Returning Multiple Values]]
 
+In this feature, we can return multiple values ​​in a simple way.
+
 - [[Functions Are Objects]]
 
 - [[Anonymous (Lambda) Functions]]
