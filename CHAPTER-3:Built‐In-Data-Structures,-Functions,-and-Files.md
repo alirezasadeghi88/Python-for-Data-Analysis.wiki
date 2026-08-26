@@ -33,7 +33,7 @@ The sorted function returns a new sorted list from the elements of any sequence
 
 3 zip:
 
-zip “pairs” up the elements of a number of lists, tuples, or other sequences to create a
+zip "pairs" up the elements of a number of lists, tuples, or other sequences to create a
 list of tuples
 
 - [[List, Set, and Dictionary Comprehensions]]
