@@ -53,19 +53,21 @@ Functions can access variables created inside the function as well as those outs
 In this feature, we can return multiple values ​​in a simple way.
 
 - [[Functions Are Objects]]
+In Python we can express structures easily.
+
+- [[Anonymous (Lambda) Functions]]
 
 Python has support for so-called anonymous or lambda functions, which are a way
 of writing functions consisting of a single statement, the result of which is the return
 value. They are defined with the lambda keyword, which has no meaning other than
 "we are declaring an anonymous function"
 
-- [[Anonymous (Lambda) Functions]]
+- [[Generators]]
 
 Many objects in Python support iteration, such as over objects in a list or lines in a file. This is accomplished by means of the iterator protocol, a generic way to make objects iterable
 
-- [[Generators]]
-
 - [[Errors and Exception Handling]]
+
 
 ## 3.3 Files and the Operating System
 
