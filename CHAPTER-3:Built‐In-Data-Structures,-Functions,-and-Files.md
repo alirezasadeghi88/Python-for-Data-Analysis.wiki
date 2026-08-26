@@ -9,6 +9,8 @@ cannot be changed.
 
 - [[List]]
 
+lists are variable length and their contents can be modified in place. Lists are mutable.
+
 - [[Dictionary]]
 
 - [[Set]]
