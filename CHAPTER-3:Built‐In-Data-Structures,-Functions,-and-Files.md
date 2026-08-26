@@ -18,6 +18,8 @@ value are Python objects. Each key is associated with a value so that a value ca
 
 - [[Set]]
 
+A set is an unordered collection of unique elements.A set can be created in two ways: via the set function or via a set literal with curly braces
+
 - [[Built-In Sequence Functions]]
 
 - [[List, Set, and Dictionary Comprehensions]]
