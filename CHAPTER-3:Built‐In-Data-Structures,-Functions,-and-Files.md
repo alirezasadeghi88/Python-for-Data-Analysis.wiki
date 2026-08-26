@@ -42,9 +42,11 @@ They allow you to concisely form a new list by filtering the elements of a colle
 
 ## 3.2 Functions
 
-Functions are the primary and most important method of code organization and reuse in Python. As a rule of thumb, if you anticipate needing to repeat the same or very similar code more than once, it may be worth writing a reusable function.
+Functions are the primary and most important method of code organization and reuse in Python. As a rule of thumb, if you anticipate needing to repeat the same or very similar code more than once, it may be worth writing a reusable function.Each function can have positional arguments and keyword arguments Keyword argu ments are most commonly used to specify default values or optional arguments.
 
 - [[Namespaces, Scope, and Local Functions]]
+
+Functions can access variables created inside the function as well as those outside the function in higher (or even global) scopes. An alternative and more descriptive name describing a variable scope in Python is a namespace. Any variables that are assigned within a function by default are assigned to the local namespace. The local namespace is created when the function is called and is immediately populated by the function’s arguments. After the function is finished, the local namespace is destroyed (with some exceptions that are outside the purview of this chapter).
 
 - [[Returning Multiple Values]]
 
