@@ -42,6 +42,8 @@ They allow you to concisely form a new list by filtering the elements of a colle
 
 ## 3.2 Functions
 
+Functions are the primary and most important method of code organization and reuse in Python. As a rule of thumb, if you anticipate needing to repeat the same or very similar code more than once, it may be worth writing a reusable function.
+
 - [[Namespaces, Scope, and Local Functions]]
 
 - [[Returning Multiple Values]]
