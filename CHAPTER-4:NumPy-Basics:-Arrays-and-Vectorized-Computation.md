@@ -50,3 +50,9 @@ files
 
 - Transposing is a special form of reshaping that similarly returns a view on the
 underlying data without copying anything.
+
+## 4.2 Pseudorandom Number Generation
+
+- The numpy.random module supplements the built-in Python random module with
+functions for efficiently generating whole arrays of sample values from many kinds of
+probability distributions.
