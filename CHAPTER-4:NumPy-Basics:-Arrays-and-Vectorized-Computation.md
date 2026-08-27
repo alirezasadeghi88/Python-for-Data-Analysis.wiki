@@ -63,3 +63,12 @@ Functions
 - A universal function, or ufunc, is a function that performs element-wise operations
 on data in ndarrays. You can think of them as fast vectorized wrappers for simple
 functions that take one or more scalar values and produce one or more scalar results.
+
+## 4.4 Array-Oriented Programming with Arrays
+
+- Using NumPy arrays enables you to express many kinds of data processing tasks as
+concise array expressions that might otherwise require writing loops. This practice
+of replacing explicit loops with array expressions is referred to by some people
+as vectorization. In general, vectorized array operations will usually be significantly
+faster than their pure Python equivalents, with the biggest impact in any kind of
+numerical computations.
