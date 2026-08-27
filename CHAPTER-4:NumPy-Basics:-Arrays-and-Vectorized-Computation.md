@@ -30,8 +30,12 @@ files
 
 - [[Creating ndarrays]]
 
-The easiest way to create an array is to use the array function. This accepts any sequence-like object (including other arrays) and produces a new NumPy array containing the passed data.
+- The easiest way to create an array is to use the array function. This accepts any sequence-like object (including other arrays) and produces a new NumPy array containing the passed data.
 
 - [[Data Types for ndarrays]]
 
-The data type or dtype is a special object containing the information (or metadata, data about data) the ndarray needs to interpret a chunk of memory as a particular type of data
+- The data type or dtype is a special object containing the information (or metadata, data about data) the ndarray needs to interpret a chunk of memory as a particular type of data
+
+- [[Arithmetic with NumPy Arrays]]
+
+- We can perform batch operations on data with arrays without using a for loop.Any arithmetic operations between equal-size arrays apply the operation element-wise
