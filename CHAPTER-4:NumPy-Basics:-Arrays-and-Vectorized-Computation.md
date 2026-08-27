@@ -27,3 +27,7 @@ files
 ## 4.1 The NumPy ndarray: A Multidimensional Array Object
 
 - One of the key features of NumPy is its N-dimensional array object, or ndarray, which is a fast, flexible container for large datasets in Python. Arrays enable you to perform mathematical operations on whole blocks of data using similar syntax to the equivalent operations between scalar elements.
+
+- [[Creating ndarrays]]
+
+The easiest way to create an array is to use the array function. This accepts any sequence-like object (including other arrays) and produces a new NumPy array containing the passed data.
