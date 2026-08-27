@@ -44,4 +44,9 @@ files
 
 - [[Fancy Indexing]]
 
-Fancy indexing is a term adopted by NumPy to describe indexing using integer arrays.
+- Fancy indexing is a term adopted by NumPy to describe indexing using integer arrays.
+
+- [[Transposing Arrays and Swapping Axes]]
+
+- Transposing is a special form of reshaping that similarly returns a view on the
+underlying data without copying anything.
