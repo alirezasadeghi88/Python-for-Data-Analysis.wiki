@@ -56,3 +56,10 @@ underlying data without copying anything.
 - The numpy.random module supplements the built-in Python random module with
 functions for efficiently generating whole arrays of sample values from many kinds of
 probability distributions.
+
+## 4.3 Universal Functions: Fast Element-Wise Array
+Functions
+
+- A universal function, or ufunc, is a function that performs element-wise operations
+on data in ndarrays. You can think of them as fast vectorized wrappers for simple
+functions that take one or more scalar values and produce one or more scalar results.
