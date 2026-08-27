@@ -39,3 +39,5 @@ files
 - [[Arithmetic with NumPy Arrays]]
 
 - We can perform batch operations on data with arrays without using a for loop.Any arithmetic operations between equal-size arrays apply the operation element-wise
+
+- [[Basic Indexing and Slicing]]
