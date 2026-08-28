@@ -72,3 +72,11 @@ of replacing explicit loops with array expressions is referred to by some people
 as vectorization. In general, vectorized array operations will usually be significantly
 faster than their pure Python equivalents, with the biggest impact in any kind of
 numerical computations.
+
+- [[Mathematical and Statistical Methods]]
+
+- A set of mathematical functions that compute statistics about an entire array or
+about the data along an axis are accessible as methods of the array class. You can
+use aggregations (sometimes called reductions) like sum, mean, and std (standard
+deviation) either by calling the array instance method or using the top-level NumPy
+function. 
