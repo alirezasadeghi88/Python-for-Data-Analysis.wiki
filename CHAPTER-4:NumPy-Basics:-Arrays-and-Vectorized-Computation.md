@@ -85,3 +85,8 @@ function.
 
 - Boolean values are coerced to 1 (True) and 0 (False) in the preceding methods. Thus,
 sum is often used as a means of counting True values in a Boolean array
+
+- [[Sorting]]
+
+- Like Python’s built-in list type, NumPy arrays can be sorted in place with the sort
+method
