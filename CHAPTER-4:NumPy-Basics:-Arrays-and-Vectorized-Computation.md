@@ -98,3 +98,9 @@ used one is numpy.unique, which returns the sorted unique values in an array
 
 ## 4.5 File Input and Output with Arrays
 - NumPy is able to save and load data to and from disk in some text or binary formats.numpy.save and numpy.load are the two workhorse functions for efficiently saving and loading array data on disk. Arrays are saved by default in an uncompressed raw binary format with file extension .npy
+
+## 4.6 Linear Algebra
+
+- Linear algebra operations, like matrix multiplication, decompositions, determinants,
+and other square matrix math, are an important part of many array libraries. Multi
+plying two two-dimensional arrays with * is an element-wise product, while matrixmultiplications require using a function. Thus, there is a function dot, both an array method and a function in the numpy namespace, for matrix multiplication
