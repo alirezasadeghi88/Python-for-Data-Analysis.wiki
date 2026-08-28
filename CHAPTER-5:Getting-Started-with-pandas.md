@@ -24,3 +24,10 @@ called its index.
 collection of columns, each of which can be a different value type (numeric, string,
 Boolean, etc.). The DataFrame has both a row and column index; it can be thought of
 as a dictionary of Series all sharing the same index.
+
+- [[Index Objects]]
+
+- pandas is Index objects are responsible for holding the axis labels (including a Data
+Frame is column names) and other metadata (like the axis name or names). Any array
+or other sequence of labels you use when constructing a Series or DataFrame is
+internally converted to an Index
