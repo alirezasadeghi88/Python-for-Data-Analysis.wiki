@@ -90,3 +90,8 @@ sum is often used as a means of counting True values in a Boolean array
 
 - Like Python’s built-in list type, NumPy arrays can be sorted in place with the sort
 method
+
+- [[Unique and Other Set Logic]]
+
+- NumPy has some basic set operations for one-dimensional ndarrays. A commonly
+used one is numpy.unique, which returns the sorted unique values in an array
