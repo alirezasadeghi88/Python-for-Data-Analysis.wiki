@@ -80,3 +80,8 @@ about the data along an axis are accessible as methods of the array class. You c
 use aggregations (sometimes called reductions) like sum, mean, and std (standard
 deviation) either by calling the array instance method or using the top-level NumPy
 function. 
+
+- [[Methods for Boolean Arrays]]
+
+- Boolean values are coerced to 1 (True) and 0 (False) in the preceding methods. Thus,
+sum is often used as a means of counting True values in a Boolean array
