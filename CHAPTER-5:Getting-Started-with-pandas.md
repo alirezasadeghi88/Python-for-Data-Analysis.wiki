@@ -9,3 +9,18 @@ array-based functions and a preference for data processing without for loops.
 While pandas adopts many coding idioms from NumPy, the biggestabout difference
 is that pandas is designed for working with tabular or heterogeneous data. NumPy, by
 contrast, is best suited for working with homogeneously typed numerical array data.
+
+## 5.1 Introduction to pandas Data Structures
+
+- [[Series]]
+
+- A Series is a one-dimensional array-like object containing a sequence of values (of
+similar types to NumPy types) of the same type and an associated array of data labels,
+called its index. 
+
+- [[DataFrame]]
+
+- A DataFrame represents a rectangular table of data and contains an ordered, named
+collection of columns, each of which can be a different value type (numeric, string,
+Boolean, etc.). The DataFrame has both a row and column index; it can be thought of
+as a dictionary of Series all sharing the same index.
