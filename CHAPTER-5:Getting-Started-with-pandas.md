@@ -31,3 +31,10 @@ as a dictionary of Series all sharing the same index.
 Frame is column names) and other metadata (like the axis name or names). Any array
 or other sequence of labels you use when constructing a Series or DataFrame is
 internally converted to an Index
+
+## 5.2 Essential Functionality
+
+- [[Reindexing]]
+
+- An important method on pandas objects is reindex, which means to create a new
+object with the values rearranged to align with the new index. 
