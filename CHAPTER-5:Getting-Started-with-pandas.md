@@ -37,4 +37,11 @@ internally converted to an Index
 - [[Reindexing]]
 
 - An important method on pandas objects is reindex, which means to create a new
-object with the values rearranged to align with the new index. 
+object with the values rearranged to align with the new index.
+
+- [[Dropping Entries from an Axis]]
+
+- Dropping one or more entries from an axis is simple if you already have an index
+array or list without those entries, since you can use the reindex method or .loc
+based indexing. As that can require a bit of munging and set logic, the drop method
+will return a new object with the indicated value or values deleted from an axis 
