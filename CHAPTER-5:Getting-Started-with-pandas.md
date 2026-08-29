@@ -58,3 +58,9 @@ For example, when you add objects, if any index pairs are not the same, the resp
 index in the result will be the union of the index pairs. 
 
 - [[Function Application and Mapping]]
+
+- [[Sorting and Ranking]]
+
+- Sorting a dataset by some criterion is another important built-in operation. To sort
+lexicographically by row or column label, use the sort_index method, which returns
+a new, sorted object
