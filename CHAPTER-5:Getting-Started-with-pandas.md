@@ -10,6 +10,8 @@ While pandas adopts many coding idioms from NumPy, the biggestabout difference
 is that pandas is designed for working with tabular or heterogeneous data. NumPy, by
 contrast, is best suited for working with homogeneously typed numerical array data.
 
+---
+
 ## 5.1 Introduction to pandas Data Structures
 
 - [[Series]]
@@ -31,6 +33,8 @@ as a dictionary of Series all sharing the same index.
 Frame is column names) and other metadata (like the axis name or names). Any array
 or other sequence of labels you use when constructing a Series or DataFrame is
 internally converted to an Index
+
+---
 
 ## 5.2 Essential Functionality
 
@@ -64,6 +68,8 @@ index in the result will be the union of the index pairs.
 - Sorting a dataset by some criterion is another important built-in operation. To sort
 lexicographically by row or column label, use the sort_index method, which returns
 a new, sorted object
+
+---
 
 ## 5.3 Summarizing and Computing Descriptive Statistics
 
