@@ -49,4 +49,12 @@ will return a new object with the indicated value or values deleted from an axis
 - [[Indexing, Selection, and Filtering]]
 
 - Series indexing (obj[...]) works analogously to NumPy array indexing, except you
-can use the Series’s index values instead of only integers. 
+can use the Series’s index values instead of only integers.
+
+- [[Arithmetic and Data Alignment]]
+
+- pandas can make it much simpler to work with objects that have different indexes.
+For example, when you add objects, if any index pairs are not the same, the respective
+
+- [[Function Application and Mapping]]
+index in the result will be the union of the index pairs. 
