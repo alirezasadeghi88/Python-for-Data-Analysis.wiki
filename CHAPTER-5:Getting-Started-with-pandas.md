@@ -45,3 +45,8 @@ object with the values rearranged to align with the new index.
 array or list without those entries, since you can use the reindex method or .loc
 based indexing. As that can require a bit of munging and set logic, the drop method
 will return a new object with the indicated value or values deleted from an axis 
+
+- [[Indexing, Selection, and Filtering]]
+
+- Series indexing (obj[...]) works analogously to NumPy array indexing, except you
+can use the Series’s index values instead of only integers. 
