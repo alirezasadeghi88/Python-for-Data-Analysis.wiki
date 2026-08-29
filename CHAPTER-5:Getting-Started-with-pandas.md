@@ -64,3 +64,11 @@ index in the result will be the union of the index pairs.
 - Sorting a dataset by some criterion is another important built-in operation. To sort
 lexicographically by row or column label, use the sort_index method, which returns
 a new, sorted object
+
+## 5.3 Summarizing and Computing Descriptive Statistics
+
+- pandas objects are equipped with a set of common mathematical and statistical meth
+ods. Most of these fall into the category of reductions or summary statistics, methods
+that extract a single value (like the sum or mean) from a Series, or a Series of values
+from the rows or columns of a DataFrame. Compared with the similar methods
+found on NumPy arrays, they have built-in handling for missing data. 
