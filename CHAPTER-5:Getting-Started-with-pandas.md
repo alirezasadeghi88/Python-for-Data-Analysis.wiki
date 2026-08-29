@@ -55,6 +55,6 @@ can use the Series’s index values instead of only integers.
 
 - pandas can make it much simpler to work with objects that have different indexes.
 For example, when you add objects, if any index pairs are not the same, the respective
+index in the result will be the union of the index pairs. 
 
 - [[Function Application and Mapping]]
-index in the result will be the union of the index pairs. 
