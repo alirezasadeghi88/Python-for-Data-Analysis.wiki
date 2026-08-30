@@ -73,3 +73,15 @@ larger arrays.
 ## 6.3 Interacting with Web APIs
 
 - Many websites have public APIs providing data feeds via JSON or some other format.
+
+---
+
+## 6.4 Interacting with Databases
+
+In a business setting, a lot of data may not be stored in text or Excel files. SQL-based
+relational databases (such as SQL Server, PostgreSQL, and MySQL) are in wide use,
+and many alternative databases have become quite popular. The choice of database
+is usually dependent on the performance, data integrity, and scalability needs of an
+application.
+pandas has some functions to simplify loading the results of a SQL query into a
+DataFrame.
