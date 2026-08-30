@@ -1,1 +1,24 @@
-..
+# CHAPTER 6:Data Loading, Storage, and File Formats.
+
+- Reading data and making it accessible (often called data loading) is a necessary firstgoing to focus on data input and output using pandas, though there are numerous tools in other libraries to help with reading and writing data in various formats. Input and output typically fall into a few main categories: reading text files and other more efficient on-disk formats, loading data from databases, and interacting with network sources like web APIs.
+
+## 6.1 Reading and Writing Data in Text Format
+
+- pandas features a number of functions for reading tabular data as a DataFrame
+object.
+
+- [[Reading Text Files in Pieces]]
+
+- When processing very large files or figuring out the right set of arguments to cor
+rectly process a large file, you may want to read only a small piece of a file or iterate
+through smaller chunks of the file.
+
+- [[Writing Data to Text Format]]
+- Data can also be exported to a delimited format
+
+- [[Working with Other Delimited Formats]]
+
+Its possible to load most forms of tabular data from disk using functions like pan
+das.read_csv. In some cases, however, some manual processing may be necessary.
+Its not uncommon to receive a file with one or more malformed lines that trip up
+pandas.read_csv
