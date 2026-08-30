@@ -37,3 +37,9 @@ comparatively much faster in general, the other libraries can better handle malf
 HTML or XML files.
 pandas has a built-in function, pandas.read_html, which uses all of these libraries to
 automatically parse tables out of HTML files as DataFrame objects.
+
+## 6.2 Binary Data Formats
+
+- One simple way to store (or serialize) data in binary format is using Python’s built-in
+pickle module. pandas objects all have a to_pickle method that writes the data to
+disk in pickle format
