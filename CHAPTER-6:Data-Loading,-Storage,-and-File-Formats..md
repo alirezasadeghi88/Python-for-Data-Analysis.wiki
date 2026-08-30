@@ -2,6 +2,8 @@
 
 - Reading data and making it accessible (often called data loading) is a necessary firstgoing to focus on data input and output using pandas, though there are numerous tools in other libraries to help with reading and writing data in various formats. Input and output typically fall into a few main categories: reading text files and other more efficient on-disk formats, loading data from databases, and interacting with network sources like web APIs.
 
+---
+
 ## 6.1 Reading and Writing Data in Text Format
 
 - pandas features a number of functions for reading tabular data as a DataFrame
@@ -38,8 +40,18 @@ HTML or XML files.
 pandas has a built-in function, pandas.read_html, which uses all of these libraries to
 automatically parse tables out of HTML files as DataFrame objects.
 
+---
+
 ## 6.2 Binary Data Formats
 
 - One simple way to store (or serialize) data in binary format is using Python’s built-in
 pickle module. pandas objects all have a to_pickle method that writes the data to
 disk in pickle format
+
+- [[Reading Microsoft Excel Files]]
+
+- pandas also supports reading tabular data stored in Excel 2003 (and higher) files
+using either the pandas.ExcelFile class or pandas.read_excel function. Internally,
+these tools use the add-on packages xlrd and openpyxl to read old-style XLS and
+newer XLSX files, respectively. These must be installed separately from pandas using
+pip or conda
