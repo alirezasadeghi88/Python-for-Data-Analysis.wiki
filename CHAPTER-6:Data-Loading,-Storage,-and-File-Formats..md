@@ -55,3 +55,15 @@ using either the pandas.ExcelFile class or pandas.read_excel function. Internall
 these tools use the add-on packages xlrd and openpyxl to read old-style XLS and
 newer XLSX files, respectively. These must be installed separately from pandas using
 pip or conda
+
+- [[Using HDF5 Format]]
+
+- HDF5 is a respected file format intended for storing large quantities of scientific array
+data. It is available as a C library, and it has interfaces available in many other lan
+guages, including Java, Julia, MATLAB, and Python. The “HDF” in HDF5 stands for
+hierarchical data format. Each HDF5 file can store multiple datasets and supporting
+metadata. Compared with simpler formats, HDF5 supports on-the-fly compression
+with a variety of compression modes, enabling data with repeated patterns to be
+stored more efficiently. HDF5 can be a good choice for working with datasets that
+don’t fit into memory, as you can efficiently read and write small sections of much
+larger arrays.
