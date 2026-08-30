@@ -28,3 +28,12 @@ pandas.read_csv
 - JSON (short for JavaScript Object Notation) has become one of the standard formats
 for sending data by HTTP request between web browsers and other applications. It
 is a much more free-form data format than a tabular text form like CSV.
+
+- [[XML and HTML: Web Scraping]]
+
+- Python has many libraries for reading and writing data in the ubiquitous HTML and
+XML formats. Examples include lxml, Beautiful Soup, and html5lib. While lxml is
+comparatively much faster in general, the other libraries can better handle malformed
+HTML or XML files.
+pandas has a built-in function, pandas.read_html, which uses all of these libraries to
+automatically parse tables out of HTML files as DataFrame objects.
