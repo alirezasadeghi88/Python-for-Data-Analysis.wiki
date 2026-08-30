@@ -67,3 +67,9 @@ with a variety of compression modes, enabling data with repeated patterns to be
 stored more efficiently. HDF5 can be a good choice for working with datasets that
 don’t fit into memory, as you can efficiently read and write small sections of much
 larger arrays.
+
+---
+
+## 6.3 Interacting with Web APIs
+
+- Many websites have public APIs providing data feeds via JSON or some other format.
