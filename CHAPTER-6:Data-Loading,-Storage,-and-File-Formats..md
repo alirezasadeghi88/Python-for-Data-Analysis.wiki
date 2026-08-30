@@ -22,3 +22,9 @@ Its possible to load most forms of tabular data from disk using functions like p
 das.read_csv. In some cases, however, some manual processing may be necessary.
 Its not uncommon to receive a file with one or more malformed lines that trip up
 pandas.read_csv
+
+- [[JSON Data]]
+ 
+- JSON (short for JavaScript Object Notation) has become one of the standard formats
+for sending data by HTTP request between web browsers and other applications. It
+is a much more free-form data format than a tabular text form like CSV.
