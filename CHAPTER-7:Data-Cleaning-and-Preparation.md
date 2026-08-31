@@ -18,3 +18,10 @@ implementation of pandas have been driven by the needs of real-world application
 
 - Missing data occurs commonly in many data analysis applications. One of the goals
 of pandas is to make working with missing data as painless as possible.
+
+- [[Filling In Missing Data]]
+
+- Rather than filtering out missing data (and potentially discarding other data along
+with it), you may want to fill in the “holes” in any number of ways. For most
+purposes, the fillna method is the workhorse function to use. Calling fillna with a
+constant replaces missing values with that value
