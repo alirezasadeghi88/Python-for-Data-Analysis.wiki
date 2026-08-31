@@ -44,3 +44,9 @@ values in an array, Series, or column in a DataFrame.
 - Filling in missing data with the fillna method is a special case of more general value
 replacement. As you’ve already seen, map can be used to modify a subset of values
 in an object, but replace provides a simpler and more flexible way to do so
+
+- [[Renaming Axis Indexes]]
+
+- Like values in a Series, axis labels can be similarly transformed by a function or
+mapping of some form to produce new, differently labeled objects. You can also
+modify the axes in place without creating a new data structure.
