@@ -65,3 +65,11 @@ modify the axes in place without creating a new data structure.
 using the numpy.random.permutation function. Calling permutation with the length
 of the axis you want to permute produces an array of integers indicating the new
 ordering
+
+- [[Computing Indicator/Dummy Variables]]
+
+- Another type of transformation for statistical modeling or machine learning applica
+tions is converting a categorical variable into a dummy or indicator matrix. If a col
+umn in a DataFrame has k distinct values, you would derive a matrix or DataFrame
+with k columns containing all 1s and 0s. pandas has a pandas.get_dummies function
+for doing this, though you could also devise one yourself.
