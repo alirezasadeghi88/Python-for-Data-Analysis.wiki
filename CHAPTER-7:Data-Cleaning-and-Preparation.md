@@ -54,3 +54,7 @@ modify the axes in place without creating a new data structure.
 - [[Discretization and Binning]]
 
 - Continuous data is often discretized or otherwise separated into "bins" for analysis.
+
+- [[Detecting and Filtering Outliers]]
+
+- Filtering or transforming outliers is largely a matter of applying array operations.
