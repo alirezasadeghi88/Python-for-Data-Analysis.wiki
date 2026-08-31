@@ -101,3 +101,14 @@ of memory.
 • Some data types, like time intervals, timedeltas, and timestamps with time zones, •
 could not be supported efficiently without using computationally expensive
 arrays of Python objects.
+
+---
+
+## 7.4 String Manipulation
+
+- Python has long been a popular raw data manipulation language in part due to its
+ease of use for string and text processing. Most text operations are made simple
+with the string object’s built-in methods. For more complex pattern matching and
+text manipulations, regular expressions may be needed. pandas adds to the mix by
+enabling you to apply string and regular expressions concisely on whole arrays of
+data, additionally handling the annoyance of missing data.
