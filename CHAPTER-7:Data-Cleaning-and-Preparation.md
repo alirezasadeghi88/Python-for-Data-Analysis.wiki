@@ -19,6 +19,12 @@ implementation of pandas have been driven by the needs of real-world application
 - Missing data occurs commonly in many data analysis applications. One of the goals
 of pandas is to make working with missing data as painless as possible.
 
+- [[Filtering Out Missing Data]]
+
+- There are a few ways to filter out missing data. While you always have the option to
+do it by hand using pandas.isna and Boolean indexing, dropna can be helpful. On a
+Series, it returns the Series with only the nonnull data and index values
+
 - [[Filling In Missing Data]]
 
 - Rather than filtering out missing data (and potentially discarding other data along
