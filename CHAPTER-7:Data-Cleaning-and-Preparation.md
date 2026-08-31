@@ -50,3 +50,7 @@ in an object, but replace provides a simpler and more flexible way to do so
 - Like values in a Series, axis labels can be similarly transformed by a function or
 mapping of some form to produce new, differently labeled objects. You can also
 modify the axes in place without creating a new data structure.
+
+- [[Discretization and Binning]]
+
+- Continuous data is often discretized or otherwise separated into "bins" for analysis.
