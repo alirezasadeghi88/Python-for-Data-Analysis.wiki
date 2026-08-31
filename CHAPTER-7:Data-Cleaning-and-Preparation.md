@@ -58,3 +58,10 @@ modify the axes in place without creating a new data structure.
 - [[Detecting and Filtering Outliers]]
 
 - Filtering or transforming outliers is largely a matter of applying array operations.
+
+- [[Permutation and Random Sampling]]
+
+- Permuting (randomly reordering) a Series or the rows in a DataFrame is possible
+using the numpy.random.permutation function. Calling permutation with the length
+of the axis you want to permute produces an array of integers indicating the new
+ordering
