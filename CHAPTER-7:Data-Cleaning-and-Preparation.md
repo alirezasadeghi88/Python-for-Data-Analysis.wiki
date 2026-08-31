@@ -14,6 +14,8 @@ elsewhere in the pandas library, feel free to share your use case on one of the
 Python mailing lists or on the pandas GitHub site. Indeed, much of the design and
 implementation of pandas have been driven by the needs of real-world applications.
 
+---
+
 ## 7.1 Handling Missing Data
 
 - Missing data occurs commonly in many data analysis applications. One of the goals
@@ -31,6 +33,8 @@ Series, it returns the Series with only the nonnull data and index values
 with it), you may want to fill in the “holes” in any number of ways. For most
 purposes, the fillna method is the workhorse function to use. Calling fillna with a
 constant replaces missing values with that value
+
+---
 
 ## 7.2 Data Transformation
 
@@ -73,3 +77,7 @@ tions is converting a categorical variable into a dummy or indicator matrix. If 
 umn in a DataFrame has k distinct values, you would derive a matrix or DataFrame
 with k columns containing all 1s and 0s. pandas has a pandas.get_dummies function
 for doing this, though you could also devise one yourself.
+
+---
+
+## 7.3 Extension Data Types
