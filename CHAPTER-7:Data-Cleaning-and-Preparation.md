@@ -31,3 +31,5 @@ Series, it returns the Series with only the nonnull data and index values
 with it), you may want to fill in the “holes” in any number of ways. For most
 purposes, the fillna method is the workhorse function to use. Calling fillna with a
 constant replaces missing values with that value
+
+## 7.2 Data Transformation
