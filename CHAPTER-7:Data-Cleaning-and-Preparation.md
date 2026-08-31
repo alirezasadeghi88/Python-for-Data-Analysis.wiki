@@ -13,3 +13,8 @@ If you identify a type of data manipulation that isn’t anywhere in this book o
 elsewhere in the pandas library, feel free to share your use case on one of the
 Python mailing lists or on the pandas GitHub site. Indeed, much of the design and
 implementation of pandas have been driven by the needs of real-world applications.
+
+## 7.1 Handling Missing Data
+
+- Missing data occurs commonly in many data analysis applications. One of the goals
+of pandas is to make working with missing data as painless as possible.
