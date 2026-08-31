@@ -38,3 +38,9 @@ constant replaces missing values with that value
 
 - For many datasets, you may wish to perform some transformation based on the
 values in an array, Series, or column in a DataFrame. 
+
+- [[Replacing Values]]
+
+- Filling in missing data with the fillna method is a special case of more general value
+replacement. As you’ve already seen, map can be used to modify a subset of values
+in an object, but replace provides a simpler and more flexible way to do so
