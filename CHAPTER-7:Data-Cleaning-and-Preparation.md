@@ -33,3 +33,8 @@ purposes, the fillna method is the workhorse function to use. Calling fillna wit
 constant replaces missing values with that value
 
 ## 7.2 Data Transformation
+
+- [[Transforming Data Using a Function or Mapping]]
+
+- For many datasets, you may wish to perform some transformation based on the
+values in an array, Series, or column in a DataFrame. 
