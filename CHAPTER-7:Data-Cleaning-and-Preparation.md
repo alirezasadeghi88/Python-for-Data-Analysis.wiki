@@ -81,3 +81,20 @@ for doing this, though you could also devise one yourself.
 ---
 
 ## 7.3 Extension Data Types
+
+- pandas was originally built upon the capabilities present in NumPy, an array comput
+ing library used primarily for working with numerical data. Many pandas concepts,
+such as missing data, were implemented using what was available in NumPy while
+trying to maximize compatibility between libraries that used NumPy and pandas
+together.
+Building on NumPy led to a number of shortcomings, such as:
+•Missing data handling for some numerical data types, such as integers and Boo‐•
+leans, was incomplete. As a result, when missing data was introduced into such
+data, pandas converted the data type to float64 and used np.nan to represent
+null values. This had compounding effects by introducing subtle issues into many
+pandas algorithms.
+•Datasets with a lot of string data were computationally expensive and used a lot •
+of memory.
+• Some data types, like time intervals, timedeltas, and timestamps with time zones, •
+could not be supported efficiently without using computationally expensive
+arrays of Python objects.
