@@ -146,3 +146,10 @@ respectively
 integer-based categorical representation or encoding. This is a popular data compres
 sion technique for data with many occurrences of similar values and can provide
 significantly faster performance with lower memory use, especially for string data.
+
+- [[Computations with Categoricals]]
+
+- Using Categorical in pandas compared with the nonencoded version (like an array
+of strings) generally behaves the same way. Some parts of pandas, like the groupby
+function, perform better when working with categoricals. There are also some func
+tions that can utilize the ordered flag.
