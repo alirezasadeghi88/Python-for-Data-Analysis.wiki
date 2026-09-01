@@ -153,3 +153,9 @@ significantly faster performance with lower memory use, especially for string da
 of strings) generally behaves the same way. Some parts of pandas, like the groupby
 function, perform better when working with categoricals. There are also some func
 tions that can utilize the ordered flag.
+
+- [[Categorical Methods]]
+
+- Series containing categorical data have several special methods similar to the Ser
+ies.str specialized string methods. This also provides convenient access to the
+categories and codes.
