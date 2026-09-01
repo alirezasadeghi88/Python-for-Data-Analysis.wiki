@@ -112,3 +112,9 @@ with the string object’s built-in methods. For more complex pattern matching a
 text manipulations, regular expressions may be needed. pandas adds to the mix by
 enabling you to apply string and regular expressions concisely on whole arrays of
 data, additionally handling the annoyance of missing data.
+
+- [[Python Built-In String Object Methods]]
+
+- In many string munging and scripting applications, built-in string methods are
+sufficient. As an example, a comma-separated string can be broken into pieces with
+split
