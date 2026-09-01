@@ -128,3 +128,7 @@ responsible for applying regular expressions to strings
 - [[String Functions in pandas]]
 
 - Cleaning up a messy dataset for analysis often requires a lot of string manipulation.
+
+---
+
+## 7.5 Categorical Data
