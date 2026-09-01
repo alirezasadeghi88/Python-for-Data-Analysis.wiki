@@ -124,3 +124,7 @@ split
 string patterns in text. A single expression, commonly called a regex, is a string
 formed according to the regular expression language. Python’s built-in re module is
 responsible for applying regular expressions to strings
+
+- [[String Functions in pandas]]
+
+- Cleaning up a messy dataset for analysis often requires a lot of string manipulation.
