@@ -48,3 +48,9 @@ from another.
 These operations are particularly important in relational databases (e.g., SQL-based).
 The pandas.merge function in pandas is the main entry point for using these algo
 rithms on your data.
+
+- [[Merging on Index]]
+
+- In some cases, the merge key(s) in a DataFrame will be found in its index (row
+labels). In this case, you can pass left_index=True or right_index=True (or both) to
+indicate that the index should be used as the merge key
