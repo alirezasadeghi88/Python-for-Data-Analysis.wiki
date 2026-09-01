@@ -15,3 +15,9 @@ dimensional form.
 by the values in one specific level. The swaplevel method takes two level numbers
 or names and returns a new object with the levels interchanged (but the data is
 otherwise unaltered)
+
+- [[Summary Statistics by Level]]
+
+- Many descriptive and summary statistics on DataFrame and Series have a level
+option in which you can specify the level you want to aggregate by on a particular
+axis.
