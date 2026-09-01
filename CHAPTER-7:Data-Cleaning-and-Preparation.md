@@ -139,3 +139,10 @@ responsible for applying regular expressions to strings
 distinct values. We have already seen functions like unique and value_counts, which
 enable us to extract the distinct values from an array and compute their frequencies,
 respectively
+
+- [[Categorical Extension Type in pandas]]
+
+- pandas has a special Categorical extension type for holding data that uses the
+integer-based categorical representation or encoding. This is a popular data compres
+sion technique for data with many occurrences of similar values and can provide
+significantly faster performance with lower memory use, especially for string data.
