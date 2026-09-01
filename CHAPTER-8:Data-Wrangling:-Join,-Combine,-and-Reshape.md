@@ -26,3 +26,17 @@ axis.
 - It's not unusual to want to use one or more columns from a DataFrame as the
 row index; alternatively, you may wish to move the row index into the DataFrame’s
 columns.
+
+## 8.2 Combining and Merging Datasets
+- Data contained in pandas objects can be combined in a number of ways:
+pandas.merge
+- Connect rows in DataFrames based on one or more keys. This will be familiar
+to users of SQL or other relational databases, as it implements database join
+operations.
+
+pandas.concat
+- Concatenate or "stack" objects together along an axis.
+
+combine_first
+- Splice together overlapping data to fill in missing values in one object with values
+from another.
