@@ -118,3 +118,9 @@ data, additionally handling the annoyance of missing data.
 - In many string munging and scripting applications, built-in string methods are
 sufficient. As an example, a comma-separated string can be broken into pieces with
 split
+
+- [[Regular Expressions]]
+- Regular expressions provide a flexible way to search or match (often more complex)
+string patterns in text. A single expression, commonly called a regex, is a string
+formed according to the regular expression language. Python’s built-in re module is
+responsible for applying regular expressions to strings
