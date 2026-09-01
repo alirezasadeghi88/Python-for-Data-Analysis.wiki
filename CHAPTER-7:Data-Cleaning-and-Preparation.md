@@ -132,3 +132,10 @@ responsible for applying regular expressions to strings
 ---
 
 ## 7.5 Categorical Data
+
+- [[Background and Motivation]]
+
+- Frequently, a column in a table may contain repeated instances of a smaller set of
+distinct values. We have already seen functions like unique and value_counts, which
+enable us to extract the distinct values from an array and compute their frequencies,
+respectively
