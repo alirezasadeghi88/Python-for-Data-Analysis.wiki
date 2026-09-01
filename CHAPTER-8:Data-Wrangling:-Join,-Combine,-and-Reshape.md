@@ -21,3 +21,8 @@ otherwise unaltered)
 - Many descriptive and summary statistics on DataFrame and Series have a level
 option in which you can specify the level you want to aggregate by on a particular
 axis.
+
+- [[Indexing with a DataFrame is columns]]
+- It's not unusual to want to use one or more columns from a DataFrame as the
+row index; alternatively, you may wish to move the row index into the DataFrame’s
+columns.
