@@ -29,6 +29,7 @@ columns.
 
 ## 8.2 Combining and Merging Datasets
 - Data contained in pandas objects can be combined in a number of ways:
+
 pandas.merge
 - Connect rows in DataFrames based on one or more keys. This will be familiar
 to users of SQL or other relational databases, as it implements database join
