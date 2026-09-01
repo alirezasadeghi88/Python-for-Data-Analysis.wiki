@@ -41,3 +41,10 @@ pandas.concat
 combine_first
 - Splice together overlapping data to fill in missing values in one object with values
 from another.
+
+- [[Database-Style DataFrame Joins]]
+
+- Merge or join operations combine datasets by linking rows using one or more keys.
+These operations are particularly important in relational databases (e.g., SQL-based).
+The pandas.merge function in pandas is the main entry point for using these algo
+rithms on your data.
