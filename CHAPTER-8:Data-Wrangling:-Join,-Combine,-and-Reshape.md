@@ -65,3 +65,7 @@ enation or stacking. NumPy's concatenate function can do this with NumPy arrays.
 - There is another data combination situation that can’t be expressed as either a merge
 or concatenation operation. You may have two datasets with indexes that overlap in
 full or in part.
+
+---
+
+## 8.3 Reshaping and Pivoting
