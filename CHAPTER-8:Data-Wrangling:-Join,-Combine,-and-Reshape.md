@@ -69,3 +69,14 @@ full or in part.
 ---
 
 ## 8.3 Reshaping and Pivoting
+
+- [[Reshaping with Hierarchical Indexing]]
+
+- Hierarchical indexing provides a consistent way to rearrange data in a DataFrame.
+There are two primary actions:
+
+stack
+- This "rotates" or pivots from the columns in the data to the rows.
+
+unstack
+- This pivots from the rows into the columns.
