@@ -54,3 +54,8 @@ rithms on your data.
 - In some cases, the merge key(s) in a DataFrame will be found in its index (row
 labels). In this case, you can pass left_index=True or right_index=True (or both) to
 indicate that the index should be used as the merge key.
+
+- [[Concatenating Along an Axis]]
+
+- Another kind of data combination operation is referred to interchangeably as concat
+enation or stacking. NumPy’s concatenate function can do this with NumPy arrays
