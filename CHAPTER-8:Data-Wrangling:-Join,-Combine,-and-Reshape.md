@@ -58,4 +58,10 @@ indicate that the index should be used as the merge key.
 - [[Concatenating Along an Axis]]
 
 - Another kind of data combination operation is referred to interchangeably as concat
-enation or stacking. NumPy’s concatenate function can do this with NumPy arrays
+enation or stacking. NumPy's concatenate function can do this with NumPy arrays.
+
+- [[Combining Data with Overlap]]
+
+- There is another data combination situation that can’t be expressed as either a merge
+or concatenation operation. You may have two datasets with indexes that overlap in
+full or in part.
