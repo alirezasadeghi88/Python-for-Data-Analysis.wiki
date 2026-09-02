@@ -80,3 +80,9 @@ stack
 
 unstack
 - This pivots from the rows into the columns.
+
+- [[Pivoting “Long” to “Wide” Format]]
+
+- A common way to store multiple time series in databases and CSV files is what
+is sometimes called long or stacked format. In this format, individual values are
+represented by a single row in a table rather than multiple values per row.
