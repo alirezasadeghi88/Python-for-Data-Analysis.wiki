@@ -52,3 +52,7 @@ ily toward preparing figures for publication. Fortunately, nearly all of the def
 behavior can be customized via global parameters governing figure size, subplot
 spacing, colors, font sizes, grid styles, and so on. One way to modify the configuration
 programmatically from Python is to use the rc method
+
+---
+
+## 9.2 Plotting with pandas and seaborn
