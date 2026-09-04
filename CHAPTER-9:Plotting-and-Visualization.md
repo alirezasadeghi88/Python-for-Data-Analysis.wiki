@@ -40,3 +40,7 @@ x-axis range to 0 to 10)
 tions, which could consist of text, arrows, or other shapes. You can add annotations
 and text using the text, arrow, and annotate functions. text draws text at given
 coordinates (x, y) on the plot with optional custom styling
+
+- [[Saving Plots to File]]
+- You can save the active figure to file using the figure object’s savefig instance
+method.
