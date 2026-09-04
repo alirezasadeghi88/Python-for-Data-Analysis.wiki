@@ -44,3 +44,11 @@ coordinates (x, y) on the plot with optional custom styling
 - [[Saving Plots to File]]
 - You can save the active figure to file using the figure object’s savefig instance
 method.
+
+- [[matplotlib Configuration]]
+
+- matplotlib comes configured with color schemes and defaults that are geared primar
+ily toward preparing figures for publication. Fortunately, nearly all of the default
+behavior can be customized via global parameters governing figure size, subplot
+spacing, colors, font sizes, grid styles, and so on. One way to modify the configuration
+programmatically from Python is to use the rc method
