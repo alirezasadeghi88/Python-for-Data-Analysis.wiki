@@ -33,3 +33,10 @@ returns the current x-axis plotting range)
 
 • Called with parameters sets the parameter value (e.g., ax.xlim([0, 10]) sets the
 x-axis range to 0 to 10)
+
+- [[Annotations and Drawing on a Subplot]]
+
+- In addition to the standard plot types, you may wish to draw your own plot annota
+tions, which could consist of text, arrows, or other shapes. You can add annotations
+and text using the text, arrow, and annotate functions. text draws text at given
+coordinates (x, y) on the plot with optional custom styling
