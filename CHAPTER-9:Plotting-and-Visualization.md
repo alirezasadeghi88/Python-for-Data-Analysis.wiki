@@ -56,3 +56,8 @@ programmatically from Python is to use the rc method
 ---
 
 ## 9.2 Plotting with pandas and seaborn
+
+- [[Line Plots]]
+
+- Series and DataFrame have a plot attribute for making some basic plot types. By
+default, plot() makes line plots 
