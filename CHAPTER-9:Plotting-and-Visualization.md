@@ -72,3 +72,11 @@ tively. In this case, the Series or DataFrame index will be used as the x (bar) 
 
 - Point plots or scatter plots can be a useful way of examining the relationship between
 two one-dimensional data series.
+
+- [[Facet Grids and Categorical Data]]
+
+- What about datasets where we have additional grouping dimensions? One way to
+visualize data with many categorical variables is to use a facet grid, which is a two
+dimensional layout of plots where the data is split across the plots on each axis based
+on the distinct values of a certain variable. seaborn has a useful built-in function cat
+plot that simplifies making many kinds of faceted plots split by categorical variables
