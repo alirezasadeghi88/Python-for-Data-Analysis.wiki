@@ -9,3 +9,13 @@ thon), we can try creating a simple plot.While libraries like seaborn and pandas
 many of the mundane details of making plots, should you wish to customize them
 beyond the function options provided, you will need to learn a bit about the matplot
 lib API.
+
+- [[Figures and Subplots]]
+
+- Plots in matplotlib reside within a Figure object. You can create a new figure with
+plt.figure:
+
+- [[Colors, Markers, and Line Styles]]
+
+- matplotlib's line plot function accepts arrays of x and y coordinates and optional
+color styling options. 
