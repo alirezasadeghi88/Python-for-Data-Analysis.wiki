@@ -19,3 +19,17 @@ plt.figure:
 
 - matplotlib's line plot function accepts arrays of x and y coordinates and optional
 color styling options. 
+
+- [[Ticks, Labels, and Legends]]
+
+- Most kinds of plot decorations can be accessed through methods on matplotlib axes
+objects. This includes methods like xlim, xticks, and xticklabels. These control the
+plot range, tick locations, and tick labels, respectively. They can be used in two ways:
+•
+
+• Called with no arguments returns the current parameter value (e.g., ax.xlim()
+returns the current x-axis plotting range)
+•
+
+• Called with parameters sets the parameter value (e.g., ax.xlim([0, 10]) sets the
+x-axis range to 0 to 10)
