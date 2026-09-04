@@ -61,3 +61,14 @@ programmatically from Python is to use the rc method
 
 - Series and DataFrame have a plot attribute for making some basic plot types. By
 default, plot() makes line plots 
+
+- [[Bar Plots]]
+
+The plot.bar() and plot.barh() make vertical and horizontal bar plots, respec
+tively. In this case, the Series or DataFrame index will be used as the x (bar) or y
+(barh) ticks
+
+- [[Scatter or Point Plots]]
+
+- Point plots or scatter plots can be a useful way of examining the relationship between
+two one-dimensional data series.
