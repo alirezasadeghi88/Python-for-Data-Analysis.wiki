@@ -50,3 +50,5 @@ function on each piece, and then attempts to concatenate the pieces.
 Returning to the tipping dataset from before, suppose you wanted to select the top
 five tip_pct values by group. First, write a function that selects the rows with the
 largest values in a particular column
+
+- [[Quantile and Bucket Analysis]]
