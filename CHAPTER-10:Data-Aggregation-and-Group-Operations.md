@@ -33,3 +33,9 @@ return values being used as the group names.
 
 - A final convenience for hierarchically indexed datasets is the ability to aggregate
 using one of the levels of an axis index.
+
+---
+
+## 10.2 Data Aggregation
+
+- Aggregations refer to any data transformation that produces scalar values from arrays.
