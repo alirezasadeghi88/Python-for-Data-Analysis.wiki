@@ -57,3 +57,9 @@ largest values in a particular column
 and pandas.qcut, for slicing data up into buckets with bins of your choosing, or by
 sample quantiles. Combining these functions with groupby makes it convenient to
 perform bucket or quantile analysis on a dataset. 
+
+- [[Example: Filling Missing Values with Group-Specific Values]]
+
+- When cleaning up missing data, in some cases you will remove data observations
+using dropna, but in others you may want to fill in the null (NA) values using a
+fixed value or some value derived from the data. fillna is the right tool to use
