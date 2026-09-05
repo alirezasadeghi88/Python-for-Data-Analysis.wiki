@@ -17,3 +17,7 @@ containing the group name along with the chunk of data.
 
 - Indexing a GroupBy object created from a DataFrame with a column name or array
 of column names has the effect of column subsetting for aggregation
+
+- [[Grouping with Dictionaries and Series]]
+
+- Grouping information may exist in a form other than an array.
