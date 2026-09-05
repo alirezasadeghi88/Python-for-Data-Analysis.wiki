@@ -63,3 +63,10 @@ perform bucket or quantile analysis on a dataset.
 - When cleaning up missing data, in some cases you will remove data observations
 using dropna, but in others you may want to fill in the null (NA) values using a
 fixed value or some value derived from the data. fillna is the right tool to use
+
+- [[Example: Random Sampling and Permutation]]
+
+- Suppose you wanted to draw a random sample (with or without replacement) from a
+large dataset for Monte Carlo simulation purposes or some other application. There
+are a number of ways to perform the “draws”; here we use the sample method for
+Series
