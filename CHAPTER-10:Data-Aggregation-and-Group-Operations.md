@@ -39,3 +39,7 @@ using one of the levels of an axis index.
 ## 10.2 Data Aggregation
 
 - Aggregations refer to any data transformation that produces scalar values from arrays.
+
+---
+
+## 10.3 Apply: General split-apply-combine
