@@ -21,3 +21,10 @@ of column names has the effect of column subsetting for aggregation
 - [[Grouping with Dictionaries and Series]]
 
 - Grouping information may exist in a form other than an array.
+
+- [[Grouping with Functions]]
+
+- Using Python functions is a more generic way of defining a group mapping compared
+with a dictionary or Series. Any function passed as a group key will be called once
+per index value (or once per column value if using axis="columns"), with the
+return values being used as the group names.
