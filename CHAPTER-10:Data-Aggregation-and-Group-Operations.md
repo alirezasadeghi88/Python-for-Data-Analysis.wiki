@@ -70,3 +70,8 @@ fixed value or some value derived from the data. fillna is the right tool to use
 large dataset for Monte Carlo simulation purposes or some other application. There
 are a number of ways to perform the “draws”; here we use the sample method for
 Series
+
+- [[Example: Group Weighted Average and Correlation]]
+
+- Under the split-apply-combine paradigm of groupby, operations between columns in
+a DataFrame or two Series, such as a group weighted average, are possible.
