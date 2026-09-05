@@ -52,3 +52,8 @@ five tip_pct values by group. First, write a function that selects the rows with
 largest values in a particular column
 
 - [[Quantile and Bucket Analysis]]
+
+ in particular pandas.cut
+and pandas.qcut, for slicing data up into buckets with bins of your choosing, or by
+sample quantiles. Combining these functions with groupby makes it convenient to
+perform bucket or quantile analysis on a dataset. 
