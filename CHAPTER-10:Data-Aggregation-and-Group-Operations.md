@@ -43,3 +43,10 @@ using one of the levels of an axis index.
 ---
 
 ## 10.3 Apply: General split-apply-combine
+
+- The most general-purpose GroupBy method is apply, which is the subject of this
+section. apply splits the object being manipulated into pieces, invokes the passed
+function on each piece, and then attempts to concatenate the pieces.
+Returning to the tipping dataset from before, suppose you wanted to select the top
+five tip_pct values by group. First, write a function that selects the rows with the
+largest values in a particular column
