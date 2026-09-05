@@ -28,3 +28,8 @@ of column names has the effect of column subsetting for aggregation
 with a dictionary or Series. Any function passed as a group key will be called once
 per index value (or once per column value if using axis="columns"), with the
 return values being used as the group names.
+
+- [[Grouping by Index Levels]]
+
+- A final convenience for hierarchically indexed datasets is the ability to aggregate
+using one of the levels of an axis index.
