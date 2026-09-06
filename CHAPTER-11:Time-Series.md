@@ -26,3 +26,8 @@ is often represented outside of pandas as Python strings or datetime objects
 
 - Time series behaves like any other Series when you are indexing and selecting data
 based on the label
+
+- [[Time Series with Duplicate Indices]]
+
+- In some applications, there may be multiple data observations falling on a particular
+timestamp.
