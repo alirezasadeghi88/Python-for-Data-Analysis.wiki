@@ -75,3 +75,7 @@ Series
 
 - Under the split-apply-combine paradigm of groupby, operations between columns in
 a DataFrame or two Series, such as a group weighted average, are possible.
+
+---
+
+## 10.4 Group Transforms and “Unwrapped” GroupBys
