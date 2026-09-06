@@ -79,3 +79,13 @@ a DataFrame or two Series, such as a group weighted average, are possible.
 ---
 
 ## 10.4 Group Transforms and “Unwrapped” GroupBys
+
+-There is
+another built-in method called transform, which is similar to apply but imposes
+more constraints on the kind of function you can use:
+•
+• It can produce a scalar value to be broadcast to the shape of the group.
+•
+• It can produce an object of the same shape as the input group.
+•
+• It must not mutate its input.
