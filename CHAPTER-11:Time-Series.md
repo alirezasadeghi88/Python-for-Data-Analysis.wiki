@@ -41,3 +41,15 @@ frequency. For many applications this is sufficient. However, it’s often desir
 work relative to a fixed frequency, such as daily, monthly, or every 15 minutes, even
 if that means introducing missing values into a time series. Fortunately, pandas has
 a full suite of standard time series frequencies and tools for resampling inferring frequencies, and generating fixed-frequency date ranges.
+
+- [[Generating Date Ranges]]
+
+- While I used it previously without explanation, pandas.date_range is responsible
+for generating a DatetimeIndex with an indicated length according to a particular
+frequency
+
+- [[Frequencies and Date Offsets]]
+
+- Frequencies in pandas are composed of a base frequency and a multiplier. Base
+frequencies are typically referred to by a string alias, like "M" for monthly or "H" for
+hourly. For each base frequency, there is an object referred to as a date offset
