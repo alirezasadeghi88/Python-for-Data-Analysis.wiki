@@ -13,3 +13,8 @@ used
 
 - You can format datetime objects and pandas Timestamp objects, which I’ll introduce
 later, as strings using str or the strftime method, passing a format specification
+
+## 11.2 Time Series Basics
+
+- A basic kind of time series object in pandas is a Series indexed by timestamps, which
+is often represented outside of pandas as Python strings or datetime objects
