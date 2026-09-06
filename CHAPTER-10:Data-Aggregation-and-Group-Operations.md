@@ -89,3 +89,16 @@ more constraints on the kind of function you can use:
 • It can produce an object of the same shape as the input group.
 •
 • It must not mutate its input.
+
+---
+
+## 10.5 Pivot Tables and Cross-Tabulation
+
+- A pivot table is a data summarization tool frequently found in spreadsheet programs
+and other data analysis software. It aggregates a table of data by one or more keys,
+arranging the data in a rectangle with some of the group keys along the rows and
+some along the columns. Pivot tables in Python with pandas are made possible
+through the groupby facility described in this chapter, combined with reshape opera
+tions utilizing hierarchical indexing. DataFrame also has a pivot_table method, and there is also a top-level pandas.pivot_table function. In addition to providing a
+convenience interface to groupby, pivot_table can add partial totals, also known as
+margins.
