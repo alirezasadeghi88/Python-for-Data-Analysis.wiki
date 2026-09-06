@@ -53,3 +53,9 @@ frequency
 - Frequencies in pandas are composed of a base frequency and a multiplier. Base
 frequencies are typically referred to by a string alias, like "M" for monthly or "H" for
 hourly. For each base frequency, there is an object referred to as a date offset
+
+- [[Shifting (Leading and Lagging) Data]]
+
+- Shifting refers to moving data backward and forward through time. Both Series and
+DataFrame have a shift method for doing naive shifts forward or backward, leaving
+the index unmodified
