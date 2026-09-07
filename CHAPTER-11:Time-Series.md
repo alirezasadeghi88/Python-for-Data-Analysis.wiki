@@ -70,3 +70,7 @@ coordinated universal time or UTC, which is the geography-independent internatio
 standard. Time zones are expressed as offsets from UTC; for example, New York is
 four hours behind UTC during daylight saving time (DST) and five hours behind the
 rest of the year.
+
+- [[Time Zone Localization and Conversion]]
+
+- By default, time series in pandas are time zone naive.
