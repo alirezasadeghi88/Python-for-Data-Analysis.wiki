@@ -86,3 +86,11 @@ another
 - If two time series with different time zones are combined, the result will be UTC.
 Since the timestamps are stored under the hood in UTC, this is a straightforward
 operation and requires no conversion
+
+---
+
+## 11.5 Periods and Period Arithmetic
+
+- Periods represent time spans, like days, months, quarters, or years. The pan
+das.Period class represents this data type, requiring a string or integer and a sup
+ported
