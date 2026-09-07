@@ -134,3 +134,8 @@ resample to group the data, then call an aggregation function
 - Downsampling is aggregating data to a regular, lower frequency. The data you’re
 aggregating doesn’t need to be fixed frequently; the desired frequency defines bin
 edges that are used to slice the time series into pieces to aggregate. 
+
+- [[Upsampling and Interpolation]]
+
+- Upsampling is converting from a lower frequency to a higher frequency, where no
+aggregation is needed.
