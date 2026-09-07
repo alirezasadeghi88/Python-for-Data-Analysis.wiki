@@ -80,3 +80,9 @@ rest of the year.
 - Similar to time series and date ranges, individual Timestamp objects similarly can
 be localized from naive to time zone-aware and converted from one time zone to
 another
+
+- [[Operations Between Different Time Zones]]
+
+- If two time series with different time zones are combined, the result will be UTC.
+Since the timestamps are stored under the hood in UTC, this is a straightforward
+operation and requires no conversion
