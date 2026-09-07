@@ -139,3 +139,7 @@ edges that are used to slice the time series into pieces to aggregate.
 
 - Upsampling is converting from a lower frequency to a higher frequency, where no
 aggregation is needed.
+
+- [[Resampling with Periods]]
+
+- Resampling data indexed by periods is similar to timestamps
