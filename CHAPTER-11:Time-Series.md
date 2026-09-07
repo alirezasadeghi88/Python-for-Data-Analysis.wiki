@@ -143,3 +143,8 @@ aggregation is needed.
 - [[Resampling with Periods]]
 
 - Resampling data indexed by periods is similar to timestamps
+
+- [[Grouped Time Resampling]]
+
+- For time series data, the resample method is semantically a group operation based on
+a time intervalization.
