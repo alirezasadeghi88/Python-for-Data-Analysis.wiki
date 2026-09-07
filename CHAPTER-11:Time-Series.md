@@ -59,3 +59,14 @@ hourly. For each base frequency, there is an object referred to as a date offset
 - Shifting refers to moving data backward and forward through time. Both Series and
 DataFrame have a shift method for doing naive shifts forward or backward, leaving
 the index unmodified
+
+---
+
+## 11.4 Time Zone Handling
+
+- Working with time zones can be one of the most unpleasant parts of time series
+manipulation. As a result, many time series users choose to work with time series in
+coordinated universal time or UTC, which is the geography-independent international
+standard. Time zones are expressed as offsets from UTC; for example, New York is
+four hours behind UTC during daylight saving time (DST) and five hours behind the
+rest of the year.
