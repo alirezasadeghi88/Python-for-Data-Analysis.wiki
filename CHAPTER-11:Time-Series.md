@@ -148,3 +148,34 @@ aggregation is needed.
 
 - For time series data, the resample method is semantically a group operation based on
 a time intervalization.
+
+---
+
+## 11.7 Moving Window Functions
+
+- An important class of array transformations used for time series operations are
+statistics and other functions evaluated over a sliding window or with exponentially
+decaying weights. This can be useful for smoothing noisy or gappy data. I call these
+moving window functions, even though they include functions without a fixed-length
+window like exponentially weighted moving average. Like other statistical functions,
+these also automatically exclude missing data.
+
+- [[Exponentially Weighted Functions]]
+
+- An alternative to using a fixed window size with equally weighted observations is
+to specify a constant decay factor to give more weight to more recent observations.
+There are a couple of ways to specify the decay factor. A popular one is using a span, which makes the result comparable to a simple moving window function with
+window size equal to the span.
+Since an exponentially weighted statistic places more weight on more recent observa
+tions, it “adapts” faster to changes compared with the equal-weighted version.
+
+- [[Binary Moving Window Functions]]
+
+- Some statistical operators, like correlation and covariance, need to operate on two
+time series.
+
+- [[User-Defined Moving Window Functions]]
+
+- The apply method on rolling and related methods provides a way to apply an array
+function of your own creation over a moving window. The only requirement is that
+the function produce a single value (a reduction) from each piece of the array. 
