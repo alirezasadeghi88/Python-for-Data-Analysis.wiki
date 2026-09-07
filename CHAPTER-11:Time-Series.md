@@ -118,6 +118,8 @@ with the to_period method
 - Fixed frequency datasets are sometimes stored with time span information spread
 across multiple columns. 
 
+---
+
 ## 11.6 Resampling and Frequency Conversion
 
 - Resampling refers to the process of converting a time series from one frequency
@@ -126,3 +128,9 @@ pling, while converting lower frequency to higher frequency is called upsampling
 Not all resampling falls into either of these categories pandas objects are equipped with a resample method, which is the workhorse func
 tion for all frequency conversion. resample has a similar API to groupby; you call
 resample to group the data, then call an aggregation function
+
+- [[Downsampling]]
+
+- Downsampling is aggregating data to a regular, lower frequency. The data you’re
+aggregating doesn’t need to be fixed frequently; the desired frequency defines bin
+edges that are used to slice the time series into pieces to aggregate. 
