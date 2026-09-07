@@ -112,3 +112,8 @@ Q-JAN through Q-DEC
 
 - Series and DataFrame objects indexed by timestamps can be converted to periods
 with the to_period method
+
+- [[Creating a PeriodIndex from Arrays]]
+
+- Fixed frequency datasets are sometimes stored with time span information spread
+across multiple columns. 
