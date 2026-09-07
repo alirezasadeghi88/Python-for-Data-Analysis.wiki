@@ -94,3 +94,8 @@ operation and requires no conversion
 - Periods represent time spans, like days, months, quarters, or years. The pan
 das.Period class represents this data type, requiring a string or integer and a sup
 ported
+
+- [[Period Frequency Conversion]]
+
+- Periods and PeriodIndex objects can be converted to another frequency with their
+asfreq method.
