@@ -38,6 +38,17 @@ collinearity
 
 ## 12.3 Introduction to statsmodels
 
+-statsmodels is a Python library for fitting many kinds of statistical models, perform
+ing statistical tests, and data exploration and visualization. statsmodels contains more
+“classical” frequentist statistical methods, while Bayesian methods and machine learn
+ing models are found in other libraries.
+Some kinds of models found in statsmodels include:
+• Linear models, generalized linear models, and robust linear models •
+• Linear mixed effects models •
+•Analysis of variance (ANOVA) methods •
+•Time series processes and state space models •
+•Generalized method of moments •
+
 - [[Estimating Linear Models]]
 
 - [[Estimating Time Series Processes]]
