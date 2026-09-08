@@ -21,3 +21,8 @@ modeling as painless as possible.
 - Patsy is a Python library for describing statistical models (especially linear models)
 with a string-based “formula syntax,” which is inspired by (but not exactly the same
 as) the formula syntax used by the R and S statistical programming languages. 
+
+- [[Data Transformations in Patsy Formulas]]
+
+- You can mix Python code into your Patsy formulas; when evaluating the formula, the
+library will try to find the functions you use in the enclosing scope
