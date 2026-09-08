@@ -33,3 +33,7 @@ Nonnumeric data can be transformed for a model design matrix in many different
 ways When you use nonnumeric terms in a Patsy formula, they are converted to dummy
 variables by default. If there is an intercept, one of the levels will be left out to avoid
 collinearity
+
+---
+
+## 12.3 Introduction to statsmodels
