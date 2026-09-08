@@ -58,3 +58,7 @@ Linear models in statsmodels have two different main interfaces: array based and
 formula based. These are accessed through these API module imports
 
 - [[Estimating Time Series Processes]]
+
+- Another class of models in statsmodels is for time series analysis. Among these
+are autoregressive processes, Kalman filtering and other state space models, and
+multivariate autoregressive models.
