@@ -39,3 +39,5 @@ collinearity
 ## 12.3 Introduction to statsmodels
 
 - [[Estimating Linear Models]]
+
+- [[Estimating Time Series Processes]]
