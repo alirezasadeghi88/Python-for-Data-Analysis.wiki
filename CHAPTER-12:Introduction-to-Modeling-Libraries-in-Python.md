@@ -62,3 +62,13 @@ formula based. These are accessed through these API module imports
 - Another class of models in statsmodels is for time series analysis. Among these
 are autoregressive processes, Kalman filtering and other state space models, and
 multivariate autoregressive models.
+
+---
+
+## 12.4 Introduction to scikit-learn
+
+- scikit-learn is one of the most widely used and trusted general-purpose Python
+machine learning toolkits. It contains a broad selection of standard supervised and
+unsupervised machine learning methods, with tools for model selection and evalua
+tion, data transformation, data loading, and model persistence. These models can
+be used for classification, clustering, prediction, and other common tasks. 
