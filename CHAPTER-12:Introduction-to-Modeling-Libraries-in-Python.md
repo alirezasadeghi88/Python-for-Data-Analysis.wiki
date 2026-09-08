@@ -51,4 +51,10 @@ Some kinds of models found in statsmodels include:
 
 - [[Estimating Linear Models]]
 
+- There are several kinds of linear regression models in statsmodels, from the more
+basic (e.g., ordinary least squares) to more complex (e.g., iteratively reweighted least
+squares).
+Linear models in statsmodels have two different main interfaces: array based and
+formula based. These are accessed through these API module imports
+
 - [[Estimating Time Series Processes]]
