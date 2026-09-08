@@ -13,3 +13,6 @@ feature engineering context.
 While details of "good" feature engineering are out of scope for this book, I will
 show some methods to make switching between data manipulation with pandas and
 modeling as painless as possible.
+
+---
+
