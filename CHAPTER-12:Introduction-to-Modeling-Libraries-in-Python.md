@@ -26,3 +26,10 @@ as) the formula syntax used by the R and S statistical programming languages.
 
 - You can mix Python code into your Patsy formulas; when evaluating the formula, the
 library will try to find the functions you use in the enclosing scope
+
+- [[Categorical Data and Patsy]]
+
+Nonnumeric data can be transformed for a model design matrix in many different
+ways When you use nonnumeric terms in a Patsy formula, they are converted to dummy
+variables by default. If there is an intercept, one of the levels will be left out to avoid
+collinearity
