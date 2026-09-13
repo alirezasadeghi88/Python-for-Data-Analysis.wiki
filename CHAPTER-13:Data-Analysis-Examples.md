@@ -17,3 +17,13 @@ use a dictionary to store counts while we iterate through the time zones
 - You can create a DataFrame from the original set of records by passing the list of
 records to pandas.DataFrame.We can look at some basic information about this new DataFrame, such as column
 names, inferred column types, or number of missing values, using frame.info()
+
+---
+
+## 13.2 MovieLens 1M Dataset
+
+- [[Measuring Rating Disagreement]]
+
+- Suppose you wanted to find the movies that are most divisive between male and
+female viewers. One way is to add a column to mean_ratings containing the differ
+ence in means, then sort by that:
