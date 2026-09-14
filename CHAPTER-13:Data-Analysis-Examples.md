@@ -27,3 +27,7 @@ names, inferred column types, or number of missing values, using frame.info()
 - Suppose you wanted to find the movies that are most divisive between male and
 female viewers. One way is to add a column to mean_ratings containing the differ
 ence in means, then sort by that:
+
+---
+
+## 13.3 US Baby Names 1880–2010
